@@ -43,7 +43,7 @@ pl.plot2D(dtm,title = "digital terrian model")
 ![image](https://github.com/SkyCol/PlantLidar/assets/97716552/89ac3b22-649b-4b18-acd4-fb29422e7f00)
 
 ## Compute height
-### Compute chm(canopy height model) or dem(digital elevation model)
+Compute chm(canopy height model) or dem(digital elevation model)
 ```
 pcd = pl.processing.normalize_height(pcd,ground_pcd,res=0.3,level="dtm")
 chm = pl.compute_chm(pcd,res=0.3)
