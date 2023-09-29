@@ -34,11 +34,22 @@ Once classify ground, we can plot the result to make sure it works well:
 pl.show_ground_result(ground_pcd,non_ground_pcd)
 ```
 ![image](https://github.com/SkyCol/PlantLidar/assets/97716552/f5da4777-0b46-422f-96b5-dd969e608fcb)
-Then we can use ground pointcloud to compute a dtm.
+Then we can use the ground point cloud to compute a dtm.
+where res represents the width (m) of each pixel
 ```
 dtm = pl.processing.compute_dtm(ground_pcd,res=0.5)
 pl.plot2D(dtm,title = "digital terrian model")
 ```
 ![image](https://github.com/SkyCol/PlantLidar/assets/97716552/89ac3b22-649b-4b18-acd4-fb29422e7f00)
 
+## Compute height
+Compute chm(canopy height model) or dem(digital elevation model)
+```
+pcd = pl.processing.normalize_height(pcd,ground_pcd,res=0.3,level="dtm")
+chm = pl.compute_chm(pcd,res=0.3)
+pl.plot2D(chm)
+```
+![image](https://github.com/SkyCol/PlantLidar/assets/97716552/685f6c80-43c9-4f0c-935a-5bf8ecd223e2)
+
+## Compute biomass
 
