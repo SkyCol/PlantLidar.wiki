@@ -9,5 +9,10 @@ import PlantLidar as pl
 
 ## Read PointCloud file
 ```
-pl.io.readPCD('')
+pcd = pl.io.readPCD('example_park.pcd')
+```
+
+## display PointCloud
+```
+pl.visualization.visualization.plot3D(pcd)
 ```
