@@ -33,4 +33,5 @@ Once classify ground, we can plot the result to make sure it works well:
 ```
 pl.show_ground_result(ground_pcd,non_ground_pcd)
 ```
+![image](https://github.com/SkyCol/PlantLidar/assets/97716552/f5da4777-0b46-422f-96b5-dd969e608fcb)
 
