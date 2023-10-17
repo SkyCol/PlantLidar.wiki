@@ -52,4 +52,10 @@ pl.plot2D(chm,title="canopy height model")
 ![image](https://github.com/SkyCol/PlantLidar/assets/97716552/685f6c80-43c9-4f0c-935a-5bf8ecd223e2)
 
 ## Compute biomass
-
+Compute wheat biomass, with 3DPI or 3DPI method
+```
+# biomass = pl.processing.compute_biomass_wheat(pcd,algorithm='3DPI') ## 3DPI method
+# print(biomass)
+# biomass = pl.processing.compute_biomass_wheat(pcd,algorithm='3DVI') ## 3DVI method
+# print(biomass)
+```
